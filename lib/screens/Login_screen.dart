@@ -27,7 +27,7 @@ class _LoginScreenState extends State<LoginScreen> {
         key: _formkey,
         child: Column(
           children: [
-            customtextformfield(hint: 'Email', icon: Icons.email, controller: emailcontroller),
+            customtextformfield(hint: 'Em', icon: Icons.email, controller: emailcontroller),
             SizedBox(height: 12,),
             customtextformfield(hint: 'password', icon: Icons.lock, controller: passcontroller , ispass: true),
             SizedBox(height: 20,),
